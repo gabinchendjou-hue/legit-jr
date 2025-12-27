@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+database.sqlite
+.DS_Store
+build/
+dist/
+
